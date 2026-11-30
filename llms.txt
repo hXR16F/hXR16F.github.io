@@ -50,9 +50,9 @@ Items marked (favorite) are marked with a ❤ on the site.
 
 - [PocketRecon-AI](https://github.com/hXR16F/PocketRecon-AI): Lightweight MCP server that gives local LLMs AI-powered cybersecurity reconnaissance capabilities; runs on low-power devices like Raspberry Pi. Tags: Python, MCP, Cybersecurity
 - [Stealth-Fingerprinter](https://github.com/hXR16F/stealth-fingerprinter): A sophisticated URL-based tracking system featuring bot detection, obfuscation capabilities and advanced endpoint management. Tags: Python, Flask
-- [WBAT64](https://github.com/hXR16F/WBAT64): Dialog boxes, menus and lists for batch files and shell scripts; a modern Rust successor to WBAT.COM. Tags: Rust, Utility
-- [AntiAV](https://github.com/hXR16F/AntiAV): A tool that makes any file undetectable by antivirus software using obfuscation techniques. Tags: Batch, Cybersecurity
+- [Auto-DVWA](https://github.com/hXR16F/Auto-DVWA): A Python script that automates exploitation of DVWA (Damn Vulnerable Web Application) vulnerabilities end to end — login, session handling, and attacks against each vulnerability module. Tags: Python, Cybersecurity, Automation
 - [Progress-Bar](https://github.com/hXR16F/progress-bar): A fancy and customizable progress bar for batch scripts, with real-time visual feedback during execution and a completion summary when finished. Tags: Batch, Utility
+- [WBAT64](https://github.com/hXR16F/WBAT64): Dialog boxes, menus and lists for batch files and shell scripts; a modern Rust successor to WBAT.COM. Tags: Rust, Utility
 - [OmegleBOT](https://github.com/hXR16F/OmegleBOT): A Selenium-powered bot that automates Omegle interactions, with support for automated chat responses. Tags: Python, Selenium, Automation
 
 ## Featured in (press and mentions)
