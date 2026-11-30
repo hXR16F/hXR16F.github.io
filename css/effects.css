@@ -63,12 +63,14 @@
 }
 
 .hero .btn-solid,
-.cta .btn-solid {
+.cta .btn-solid,
+.project-hd .btn-solid {
     animation: btn-breathe 3.2s ease-in-out infinite;
 }
 
 .hero .btn-solid:hover,
-.cta .btn-solid:hover {
+.cta .btn-solid:hover,
+.project-hd .btn-solid:hover {
     animation: none;
 }
 

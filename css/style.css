@@ -473,7 +473,8 @@ section:has(> .sec-hd) {
     isolation: isolate;
 }
 
-.hero::before {
+.hero::before,
+.project-hd::before {
     content: "";
     position: absolute;
     inset: 0 -2rem;
@@ -490,6 +491,10 @@ section:has(> .sec-hd) {
     line-height: 0.92;
     letter-spacing: -0.055em;
     padding-bottom: 0.06em;
+}
+
+.main-card-name,
+.project-title {
     background: linear-gradient(180deg, var(--fg) 20%, oklch(0.72 0.02 285));
     -webkit-background-clip: text;
     background-clip: text;

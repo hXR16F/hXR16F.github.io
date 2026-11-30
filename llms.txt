@@ -16,7 +16,7 @@ The site is a single page with these sections: Main, About, Stack, Projects, Men
 - Actively takes part in cybersecurity challenges on TryHackMe, ranked in the Top 1% globally.
 - Semi-finalist at the Pix Programming Challenge on "Master" difficulty in 2020.
 
-Highlights shown on the site: 200+ GitHub stars; Top 1% on TryHackMe; first code written at age 9; semi-finalist at the Pix Programming Challenge.
+Highlights shown on the site: 50+ GitHub repositories; Top 1% on TryHackMe; first code written at age 9; semi-finalist at the Pix Programming Challenge.
 
 ## Technology stack
 
@@ -48,9 +48,9 @@ Items marked (favorite) are marked with a ❤ on the site.
 
 ## Featured projects
 
-- [1000420.xyz](https://1000420.xyz/): A playful digital experimentation platform offering a curated collection of interactive tools and mini-experiments to explore, tinker with, and enjoy. Tags: Python, Flask, API
 - [PocketRecon-AI](https://github.com/hXR16F/PocketRecon-AI): Lightweight MCP server that gives local LLMs AI-powered cybersecurity reconnaissance capabilities; runs on low-power devices like Raspberry Pi. Tags: Python, MCP, Cybersecurity
 - [Stealth-Fingerprinter](https://github.com/hXR16F/stealth-fingerprinter): A sophisticated URL-based tracking system featuring bot detection, obfuscation capabilities and advanced endpoint management. Tags: Python, Flask
+- [WBAT64](https://github.com/hXR16F/WBAT64): Dialog boxes, menus and lists for batch files and shell scripts; a modern Rust successor to WBAT.COM. Tags: Rust, Utility
 - [AntiAV](https://github.com/hXR16F/AntiAV): A tool that makes any file undetectable by antivirus software using obfuscation techniques. Tags: Batch, Cybersecurity
 - [Progress-Bar](https://github.com/hXR16F/progress-bar): A fancy and customizable progress bar for batch scripts, with real-time visual feedback during execution and a completion summary when finished. Tags: Batch, Utility
 - [OmegleBOT](https://github.com/hXR16F/OmegleBOT): A Selenium-powered bot that automates Omegle interactions, with support for automated chat responses. Tags: Python, Selenium, Automation
